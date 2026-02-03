@@ -1,0 +1,398 @@
+"product_key","product_id","product_number","product_name","category_id","category","subcategory","maintenance_required","product_cost","cost_category","product_line","start_date","end_date","status","lifecycle_days"
+"1",210,"FR-R92B-58","HL Road Frame - Black- 58","CO_RF","Components","Road Frames","Yes",0,"Low Cost","Road","2003-07-01",NULL,"Active",8076
+"2",211,"FR-R92R-58","HL Road Frame - Red- 58","CO_RF","Components","Road Frames","Yes",0,"Low Cost","Road","2003-07-01",NULL,"Active",8076
+"3",348,"BK-M82B-38","Mountain-100 Black- 38","BI_MB","Bikes","Mountain Bikes","Yes",1898,"High Cost","Mountain","2011-07-01",NULL,"Active",5154
+"4",349,"BK-M82B-42","Mountain-100 Black- 42","BI_MB","Bikes","Mountain Bikes","Yes",1898,"High Cost","Mountain","2011-07-01",NULL,"Active",5154
+"5",350,"BK-M82B-44","Mountain-100 Black- 44","BI_MB","Bikes","Mountain Bikes","Yes",1898,"High Cost","Mountain","2011-07-01",NULL,"Active",5154
+"6",351,"BK-M82B-48","Mountain-100 Black- 48","BI_MB","Bikes","Mountain Bikes","Yes",1898,"High Cost","Mountain","2011-07-01",NULL,"Active",5154
+"7",344,"BK-M82S-38","Mountain-100 Silver- 38","BI_MB","Bikes","Mountain Bikes","Yes",1912,"High Cost","Mountain","2011-07-01",NULL,"Active",5154
+"8",345,"BK-M82S-42","Mountain-100 Silver- 42","BI_MB","Bikes","Mountain Bikes","Yes",1912,"High Cost","Mountain","2011-07-01",NULL,"Active",5154
+"9",346,"BK-M82S-44","Mountain-100 Silver- 44","BI_MB","Bikes","Mountain Bikes","Yes",1912,"High Cost","Mountain","2011-07-01",NULL,"Active",5154
+"10",347,"BK-M82S-48","Mountain-100 Silver- 48","BI_MB","Bikes","Mountain Bikes","Yes",1912,"High Cost","Mountain","2011-07-01",NULL,"Active",5154
+"11",338,"BK-R50B-44","Road-650 Black- 44","BI_RB","Bikes","Road Bikes","Yes",413,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"12",340,"BK-R50B-48","Road-650 Black- 48","BI_RB","Bikes","Road Bikes","Yes",413,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"13",342,"BK-R50B-52","Road-650 Black- 52","BI_RB","Bikes","Road Bikes","Yes",413,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"14",332,"BK-R50B-58","Road-650 Black- 58","BI_RB","Bikes","Road Bikes","Yes",413,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"15",334,"BK-R50B-60","Road-650 Black- 60","BI_RB","Bikes","Road Bikes","Yes",413,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"16",336,"BK-R50B-62","Road-650 Black- 62","BI_RB","Bikes","Road Bikes","Yes",413,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"17",326,"BK-R50R-44","Road-650 Red- 44","BI_RB","Bikes","Road Bikes","Yes",413,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"18",328,"BK-R50R-48","Road-650 Red- 48","BI_RB","Bikes","Road Bikes","Yes",413,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"19",330,"BK-R50R-52","Road-650 Red- 52","BI_RB","Bikes","Road Bikes","Yes",413,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"20",320,"BK-R50R-58","Road-650 Red- 58","BI_RB","Bikes","Road Bikes","Yes",413,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"21",322,"BK-R50R-60","Road-650 Red- 60","BI_RB","Bikes","Road Bikes","Yes",413,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"22",324,"BK-R50R-62","Road-650 Red- 62","BI_RB","Bikes","Road Bikes","Yes",413,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"23",317,"BK-R68R-44","Road-450 Red- 44","BI_RB","Bikes","Road Bikes","Yes",885,"Medium Cost","Road","2011-07-01",NULL,"Active",5154
+"24",318,"BK-R68R-48","Road-450 Red- 48","BI_RB","Bikes","Road Bikes","Yes",885,"Medium Cost","Road","2011-07-01",NULL,"Active",5154
+"25",319,"BK-R68R-52","Road-450 Red- 52","BI_RB","Bikes","Road Bikes","Yes",885,"Medium Cost","Road","2011-07-01",NULL,"Active",5154
+"26",315,"BK-R68R-58","Road-450 Red- 58","BI_RB","Bikes","Road Bikes","Yes",885,"Medium Cost","Road","2011-07-01",NULL,"Active",5154
+"27",316,"BK-R68R-60","Road-450 Red- 60","BI_RB","Bikes","Road Bikes","Yes",885,"Medium Cost","Road","2011-07-01",NULL,"Active",5154
+"28",311,"BK-R93R-44","Road-150 Red- 44","BI_RB","Bikes","Road Bikes","Yes",2171,"High Cost","Road","2011-07-01",NULL,"Active",5154
+"29",312,"BK-R93R-48","Road-150 Red- 48","BI_RB","Bikes","Road Bikes","Yes",2171,"High Cost","Road","2011-07-01",NULL,"Active",5154
+"30",313,"BK-R93R-52","Road-150 Red- 52","BI_RB","Bikes","Road Bikes","Yes",2171,"High Cost","Road","2011-07-01",NULL,"Active",5154
+"31",314,"BK-R93R-56","Road-150 Red- 56","BI_RB","Bikes","Road Bikes","Yes",2171,"High Cost","Road","2011-07-01",NULL,"Active",5154
+"32",310,"BK-R93R-62","Road-150 Red- 62","BI_RB","Bikes","Road Bikes","Yes",2171,"High Cost","Road","2011-07-01",NULL,"Active",5154
+"33",223,"CA-1098","AWC Logo Cap","CL_CA","Clothing","Caps","No",6,"Low Cost","Unknow","2011-07-01","2012-06-30","Discontinued",365
+"34",304,"FR-M94B-38","HL Mountain Frame - Black- 38","CO_MF","Components","Mountain Frames","Yes",617,"Medium Cost","Mountain","2011-07-01","2012-06-30","Discontinued",365
+"35",296,"FR-M94B-42","HL Mountain Frame - Black- 42","CO_MF","Components","Mountain Frames","Yes",617,"Medium Cost","Mountain","2011-07-01","2012-06-30","Discontinued",365
+"36",299,"FR-M94B-44","HL Mountain Frame - Black- 44","CO_MF","Components","Mountain Frames","Yes",699,"Medium Cost","Mountain","2011-07-01",NULL,"Active",5154
+"37",301,"FR-M94B-46","HL Mountain Frame - Black- 46","CO_MF","Components","Mountain Frames","Yes",617,"Medium Cost","Mountain","2011-07-01","2012-06-30","Discontinued",365
+"38",300,"FR-M94B-48","HL Mountain Frame - Black- 48","CO_MF","Components","Mountain Frames","Yes",699,"Medium Cost","Mountain","2011-07-01",NULL,"Active",5154
+"39",307,"FR-M94S-38","HL Mountain Frame - Silver- 38","CO_MF","Components","Mountain Frames","Yes",624,"Medium Cost","Mountain","2011-07-01","2012-06-30","Discontinued",365
+"40",288,"FR-M94S-42","HL Mountain Frame - Silver- 42","CO_MF","Components","Mountain Frames","Yes",624,"Medium Cost","Mountain","2011-07-01","2012-06-30","Discontinued",365
+"41",291,"FR-M94S-44","HL Mountain Frame - Silver- 44","CO_MF","Components","Mountain Frames","Yes",707,"Medium Cost","Mountain","2011-07-01",NULL,"Active",5154
+"42",293,"FR-M94S-46","HL Mountain Frame - Silver- 46","CO_MF","Components","Mountain Frames","Yes",624,"Medium Cost","Mountain","2011-07-01","2012-06-30","Discontinued",365
+"43",292,"FR-M94S-52","HL Mountain Frame - Silver- 48","CO_MF","Components","Mountain Frames","Yes",707,"Medium Cost","Mountain","2011-07-01",NULL,"Active",5154
+"44",279,"FR-R38B-44","LL Road Frame - Black- 44","CO_RF","Components","Road Frames","Yes",176,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"45",282,"FR-R38B-48","LL Road Frame - Black- 48","CO_RF","Components","Road Frames","Yes",176,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"46",285,"FR-R38B-52","LL Road Frame - Black- 52","CO_RF","Components","Road Frames","Yes",176,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"47",253,"FR-R38B-58","LL Road Frame - Black- 58","CO_RF","Components","Road Frames","Yes",176,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"48",256,"FR-R38B-60","LL Road Frame - Black- 60","CO_RF","Components","Road Frames","Yes",176,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"49",259,"FR-R38B-62","LL Road Frame - Black- 62","CO_RF","Components","Road Frames","Yes",176,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"50",262,"FR-R38R-44","LL Road Frame - Red- 44","CO_RF","Components","Road Frames","Yes",181,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"51",264,"FR-R38R-48","LL Road Frame - Red- 48","CO_RF","Components","Road Frames","Yes",181,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"52",266,"FR-R38R-52","LL Road Frame - Red- 52","CO_RF","Components","Road Frames","Yes",181,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"53",268,"FR-R38R-58","LL Road Frame - Red- 58","CO_RF","Components","Road Frames","Yes",181,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"54",270,"FR-R38R-60","LL Road Frame - Red- 60","CO_RF","Components","Road Frames","Yes",181,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"55",272,"FR-R38R-62","LL Road Frame - Red- 62","CO_RF","Components","Road Frames","Yes",181,"Low Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"56",274,"FR-R72R-44","ML Road Frame - Red- 44","CO_RF","Components","Road Frames","Yes",352,"Low Cost","Road","2011-07-01",NULL,"Active",5154
+"57",275,"FR-R72R-48","ML Road Frame - Red- 48","CO_RF","Components","Road Frames","Yes",352,"Low Cost","Road","2011-07-01",NULL,"Active",5154
+"58",276,"FR-R72R-52","ML Road Frame - Red- 52","CO_RF","Components","Road Frames","Yes",352,"Low Cost","Road","2011-07-01",NULL,"Active",5154
+"59",277,"FR-R72R-58","ML Road Frame - Red- 58","CO_RF","Components","Road Frames","Yes",352,"Low Cost","Road","2011-07-01",NULL,"Active",5154
+"60",278,"FR-R72R-60","ML Road Frame - Red- 60","CO_RF","Components","Road Frames","Yes",352,"Low Cost","Road","2011-07-01",NULL,"Active",5154
+"61",241,"FR-R92R-44","HL Road Frame - Red- 44","CO_RF","Components","Road Frames","Yes",748,"Medium Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"62",244,"FR-R92R-48","HL Road Frame - Red- 48","CO_RF","Components","Road Frames","Yes",748,"Medium Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"63",247,"FR-R92R-52","HL Road Frame - Red- 52","CO_RF","Components","Road Frames","Yes",748,"Medium Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"64",250,"FR-R92R-56","HL Road Frame - Red- 56","CO_RF","Components","Road Frames","Yes",748,"Medium Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"65",238,"FR-R92R-62","HL Road Frame - Red- 62","CO_RF","Components","Road Frames","Yes",748,"Medium Cost","Road","2011-07-01","2012-06-30","Discontinued",365
+"66",215,"HL-U509","Sport-100 Helmet- Black","AC_HE","Accessories","Helmets","Yes",12,"Low Cost","Unknow","2011-07-01","2012-06-30","Discontinued",365
+"67",220,"HL-U509-B","Sport-100 Helmet- Blue","AC_HE","Accessories","Helmets","Yes",12,"Low Cost","Unknow","2011-07-01","2012-06-30","Discontinued",365
+"68",212,"HL-U509-R","Sport-100 Helmet- Red","AC_HE","Accessories","Helmets","Yes",12,"Low Cost","Unknow","2011-07-01","2012-06-30","Discontinued",365
+"69",232,"LJ-0192-L","Long-Sleeve Logo Jersey- L","CL_JE","Clothing","Jerseys","No",32,"Low Cost","Unknow","2011-07-01","2012-06-30","Discontinued",365
+"70",229,"LJ-0192-M","Long-Sleeve Logo Jersey- M","CL_JE","Clothing","Jerseys","No",32,"Low Cost","Unknow","2011-07-01","2012-06-30","Discontinued",365
+"71",226,"LJ-0192-S","Long-Sleeve Logo Jersey- S","CL_JE","Clothing","Jerseys","No",32,"Low Cost","Unknow","2011-07-01","2012-06-30","Discontinued",365
+"72",235,"LJ-0192-X","Long-Sleeve Logo Jersey- XL","CL_JE","Clothing","Jerseys","No",32,"Low Cost","Unknow","2011-07-01","2012-06-30","Discontinued",365
+"73",219,"SO-B909-L","Mountain Bike Socks- L","CL_SO","Clothing","Socks","No",3,"Low Cost","Mountain","2011-07-01",NULL,"Active",5154
+"74",218,"SO-B909-M","Mountain Bike Socks- M","CL_SO","Clothing","Socks","No",3,"Low Cost","Mountain","2011-07-01",NULL,"Active",5154
+"75",364,"BK-M47B-38","Mountain-300 Black- 38","BI_MB","Bikes","Mountain Bikes","Yes",598,"Medium Cost","Mountain","2012-07-01",NULL,"Active",4788
+"76",365,"BK-M47B-40","Mountain-300 Black- 40","BI_MB","Bikes","Mountain Bikes","Yes",598,"Medium Cost","Mountain","2012-07-01",NULL,"Active",4788
+"77",366,"BK-M47B-44","Mountain-300 Black- 44","BI_MB","Bikes","Mountain Bikes","Yes",598,"Medium Cost","Mountain","2012-07-01",NULL,"Active",4788
+"78",367,"BK-M47B-48","Mountain-300 Black- 48","BI_MB","Bikes","Mountain Bikes","Yes",598,"Medium Cost","Mountain","2012-07-01",NULL,"Active",4788
+"79",358,"BK-M68B-38","Mountain-200 Black- 38","BI_MB","Bikes","Mountain Bikes","Yes",1106,"Medium Cost","Mountain","2012-07-01","2013-06-30","Discontinued",364
+"80",360,"BK-M68B-42","Mountain-200 Black- 42","BI_MB","Bikes","Mountain Bikes","Yes",1106,"Medium Cost","Mountain","2012-07-01","2013-06-30","Discontinued",364
+"81",362,"BK-M68B-46","Mountain-200 Black- 46","BI_MB","Bikes","Mountain Bikes","Yes",1106,"Medium Cost","Mountain","2012-07-01","2013-06-30","Discontinued",364
+"82",352,"BK-M68S-38","Mountain-200 Silver- 38","BI_MB","Bikes","Mountain Bikes","Yes",1118,"Medium Cost","Mountain","2012-07-01","2013-06-30","Discontinued",364
+"83",354,"BK-M68S-42","Mountain-200 Silver- 42","BI_MB","Bikes","Mountain Bikes","Yes",1118,"Medium Cost","Mountain","2012-07-01","2013-06-30","Discontinued",364
+"84",356,"BK-M68S-46","Mountain-200 Silver- 46","BI_MB","Bikes","Mountain Bikes","Yes",1118,"Medium Cost","Mountain","2012-07-01","2013-06-30","Discontinued",364
+"85",339,"BK-R50B-44","Road-650 Black- 44","BI_RB","Bikes","Road Bikes","Yes",487,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"86",341,"BK-R50B-48","Road-650 Black- 48","BI_RB","Bikes","Road Bikes","Yes",487,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"87",343,"BK-R50B-52","Road-650 Black- 52","BI_RB","Bikes","Road Bikes","Yes",487,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"88",333,"BK-R50B-58","Road-650 Black- 58","BI_RB","Bikes","Road Bikes","Yes",487,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"89",335,"BK-R50B-60","Road-650 Black- 60","BI_RB","Bikes","Road Bikes","Yes",487,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"90",337,"BK-R50B-62","Road-650 Black- 62","BI_RB","Bikes","Road Bikes","Yes",487,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"91",327,"BK-R50R-44","Road-650 Red- 44","BI_RB","Bikes","Road Bikes","Yes",487,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"92",329,"BK-R50R-48","Road-650 Red- 48","BI_RB","Bikes","Road Bikes","Yes",487,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"93",331,"BK-R50R-52","Road-650 Red- 52","BI_RB","Bikes","Road Bikes","Yes",487,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"94",321,"BK-R50R-58","Road-650 Red- 58","BI_RB","Bikes","Road Bikes","Yes",487,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"95",323,"BK-R50R-60","Road-650 Red- 60","BI_RB","Bikes","Road Bikes","Yes",487,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"96",325,"BK-R50R-62","Road-650 Red- 62","BI_RB","Bikes","Road Bikes","Yes",487,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"97",381,"BK-R64Y-38","Road-550-W Yellow- 38","BI_RB","Bikes","Road Bikes","Yes",606,"Medium Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"98",383,"BK-R64Y-40","Road-550-W Yellow- 40","BI_RB","Bikes","Road Bikes","Yes",606,"Medium Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"99",385,"BK-R64Y-42","Road-550-W Yellow- 42","BI_RB","Bikes","Road Bikes","Yes",606,"Medium Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"100",387,"BK-R64Y-44","Road-550-W Yellow- 44","BI_RB","Bikes","Road Bikes","Yes",606,"Medium Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"101",389,"BK-R64Y-48","Road-550-W Yellow- 48","BI_RB","Bikes","Road Bikes","Yes",606,"Medium Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"102",373,"BK-R89B-44","Road-250 Black- 44","BI_RB","Bikes","Road Bikes","Yes",1321,"Medium Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"103",375,"BK-R89B-48","Road-250 Black- 48","BI_RB","Bikes","Road Bikes","Yes",1321,"Medium Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"104",377,"BK-R89B-52","Road-250 Black- 52","BI_RB","Bikes","Road Bikes","Yes",1321,"Medium Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"105",379,"BK-R89B-58","Road-250 Black- 58","BI_RB","Bikes","Road Bikes","Yes",1321,"Medium Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"106",368,"BK-R89R-44","Road-250 Red- 44","BI_RB","Bikes","Road Bikes","Yes",1519,"High Cost","Road","2012-07-01",NULL,"Active",4788
+"107",369,"BK-R89R-48","Road-250 Red- 48","BI_RB","Bikes","Road Bikes","Yes",1519,"High Cost","Road","2012-07-01",NULL,"Active",4788
+"108",370,"BK-R89R-52","Road-250 Red- 52","BI_RB","Bikes","Road Bikes","Yes",1519,"High Cost","Road","2012-07-01",NULL,"Active",4788
+"109",371,"BK-R89R-58","Road-250 Red- 58","BI_RB","Bikes","Road Bikes","Yes",1321,"Medium Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"110",224,"CA-1098","AWC Logo Cap","CL_CA","Clothing","Caps","No",5,"Low Cost","Unknow","2012-07-01","2013-06-30","Discontinued",364
+"111",391,"FK-1639","LL Fork","CO_FO","Components","Forks","Yes",66,"Low Cost","Unknow","2012-07-01",NULL,"Active",4788
+"112",392,"FK-5136","ML Fork","CO_FO","Components","Forks","Yes",78,"Low Cost","Unknow","2012-07-01",NULL,"Active",4788
+"113",393,"FK-9939","HL Fork","CO_FO","Components","Forks","Yes",102,"Low Cost","Unknow","2012-07-01",NULL,"Active",4788
+"114",409,"FR-M63B-38","ML Mountain Frame - Black- 38","CO_MF","Components","Mountain Frames","Yes",186,"Low Cost","Mountain","2012-07-01",NULL,"Active",4788
+"115",426,"FR-M63B-40","ML Mountain Frame - Black- 40","CO_MF","Components","Mountain Frames","Yes",186,"Low Cost","Mountain","2012-07-01",NULL,"Active",4788
+"116",427,"FR-M63B-44","ML Mountain Frame - Black- 44","CO_MF","Components","Mountain Frames","Yes",186,"Low Cost","Mountain","2012-07-01",NULL,"Active",4788
+"117",428,"FR-M63B-48","ML Mountain Frame - Black- 48","CO_MF","Components","Mountain Frames","Yes",186,"Low Cost","Mountain","2012-07-01",NULL,"Active",4788
+"118",305,"FR-M94B-38","HL Mountain Frame - Black- 38","CO_MF","Components","Mountain Frames","Yes",654,"Medium Cost","Mountain","2012-07-01","2013-06-30","Discontinued",364
+"119",297,"FR-M94B-42","HL Mountain Frame - Black- 42","CO_MF","Components","Mountain Frames","Yes",654,"Medium Cost","Mountain","2012-07-01","2013-06-30","Discontinued",364
+"120",302,"FR-M94B-46","HL Mountain Frame - Black- 46","CO_MF","Components","Mountain Frames","Yes",654,"Medium Cost","Mountain","2012-07-01","2013-06-30","Discontinued",364
+"121",308,"FR-M94S-38","HL Mountain Frame - Silver- 38","CO_MF","Components","Mountain Frames","Yes",661,"Medium Cost","Mountain","2012-07-01","2013-06-30","Discontinued",364
+"122",289,"FR-M94S-42","HL Mountain Frame - Silver- 42","CO_MF","Components","Mountain Frames","Yes",661,"Medium Cost","Mountain","2012-07-01","2013-06-30","Discontinued",364
+"123",294,"FR-M94S-46","HL Mountain Frame - Silver- 46","CO_MF","Components","Mountain Frames","Yes",661,"Medium Cost","Mountain","2012-07-01","2013-06-30","Discontinued",364
+"124",280,"FR-R38B-44","LL Road Frame - Black- 44","CO_RF","Components","Road Frames","Yes",170,"Low Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"125",283,"FR-R38B-48","LL Road Frame - Black- 48","CO_RF","Components","Road Frames","Yes",170,"Low Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"126",286,"FR-R38B-52","LL Road Frame - Black- 52","CO_RF","Components","Road Frames","Yes",170,"Low Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"127",254,"FR-R38B-58","LL Road Frame - Black- 58","CO_RF","Components","Road Frames","Yes",170,"Low Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"128",257,"FR-R38B-60","LL Road Frame - Black- 60","CO_RF","Components","Road Frames","Yes",170,"Low Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"129",260,"FR-R38B-62","LL Road Frame - Black- 62","CO_RF","Components","Road Frames","Yes",170,"Low Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"130",263,"FR-R38R-44","LL Road Frame - Red- 44","CO_RF","Components","Road Frames","Yes",187,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"131",265,"FR-R38R-48","LL Road Frame - Red- 48","CO_RF","Components","Road Frames","Yes",187,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"132",267,"FR-R38R-52","LL Road Frame - Red- 52","CO_RF","Components","Road Frames","Yes",187,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"133",269,"FR-R38R-58","LL Road Frame - Red- 58","CO_RF","Components","Road Frames","Yes",187,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"134",271,"FR-R38R-60","LL Road Frame - Red- 60","CO_RF","Components","Road Frames","Yes",187,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"135",273,"FR-R38R-62","LL Road Frame - Red- 62","CO_RF","Components","Road Frames","Yes",187,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"136",417,"FR-R72Y-38","ML Road Frame-W - Yellow- 38","CO_RF","Components","Road Frames","Yes",300,"Low Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"137",429,"FR-R72Y-40","ML Road Frame-W - Yellow- 40","CO_RF","Components","Road Frames","Yes",300,"Low Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"138",431,"FR-R72Y-42","ML Road Frame-W - Yellow- 42","CO_RF","Components","Road Frames","Yes",300,"Low Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"139",433,"FR-R72Y-44","ML Road Frame-W - Yellow- 44","CO_RF","Components","Road Frames","Yes",300,"Low Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"140",435,"FR-R72Y-48","ML Road Frame-W - Yellow- 48","CO_RF","Components","Road Frames","Yes",300,"Low Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"141",439,"FR-R92B-44","HL Road Frame - Black- 44","CO_RF","Components","Road Frames","Yes",722,"Medium Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"142",441,"FR-R92B-48","HL Road Frame - Black- 48","CO_RF","Components","Road Frames","Yes",722,"Medium Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"143",443,"FR-R92B-52","HL Road Frame - Black- 52","CO_RF","Components","Road Frames","Yes",722,"Medium Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"144",437,"FR-R92B-62","HL Road Frame - Black- 62","CO_RF","Components","Road Frames","Yes",722,"Medium Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"145",242,"FR-R92R-44","HL Road Frame - Red- 44","CO_RF","Components","Road Frames","Yes",722,"Medium Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"146",245,"FR-R92R-48","HL Road Frame - Red- 48","CO_RF","Components","Road Frames","Yes",722,"Medium Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"147",248,"FR-R92R-52","HL Road Frame - Red- 52","CO_RF","Components","Road Frames","Yes",722,"Medium Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"148",251,"FR-R92R-56","HL Road Frame - Red- 56","CO_RF","Components","Road Frames","Yes",722,"Medium Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"149",239,"FR-R92R-62","HL Road Frame - Red- 62","CO_RF","Components","Road Frames","Yes",722,"Medium Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"150",410,"FW-M423","LL Mountain Front Wheel","CO_WH","Components","Wheels","Yes",27,"Low Cost","Mountain","2012-07-01",NULL,"Active",4788
+"151",411,"FW-M762","ML Mountain Front Wheel","CO_WH","Components","Wheels","Yes",93,"Low Cost","Mountain","2012-07-01",NULL,"Active",4788
+"152",412,"FW-M928","HL Mountain Front Wheel","CO_WH","Components","Wheels","Yes",133,"Low Cost","Mountain","2012-07-01",NULL,"Active",4788
+"153",413,"FW-R623","LL Road Front Wheel","CO_WH","Components","Wheels","Yes",38,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"154",414,"FW-R762","ML Road Front Wheel","CO_WH","Components","Wheels","Yes",110,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"155",415,"FW-R820","HL Road Front Wheel","CO_WH","Components","Wheels","Yes",147,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"156",416,"FW-T905","Touring Front Wheel","CO_WH","Components","Wheels","Yes",97,"Low Cost","Touring","2012-07-01",NULL,"Active",4788
+"157",470,"GL-F110-L","Full-Finger Gloves- L","CL_GL","Clothing","Gloves","No",16,"Low Cost","Mountain","2012-07-01",NULL,"Active",4788
+"158",469,"GL-F110-M","Full-Finger Gloves- M","CL_GL","Clothing","Gloves","No",16,"Low Cost","Mountain","2012-07-01",NULL,"Active",4788
+"159",468,"GL-F110-S","Full-Finger Gloves- S","CL_GL","Clothing","Gloves","No",16,"Low Cost","Mountain","2012-07-01",NULL,"Active",4788
+"160",466,"GL-H102-L","Half-Finger Gloves- L","CL_GL","Clothing","Gloves","No",10,"Low Cost","Unknow","2012-07-01","2013-06-30","Discontinued",364
+"161",464,"GL-H102-M","Half-Finger Gloves- M","CL_GL","Clothing","Gloves","No",10,"Low Cost","Unknow","2012-07-01","2013-06-30","Discontinued",364
+"162",462,"GL-H102-S","Half-Finger Gloves- S","CL_GL","Clothing","Gloves","No",10,"Low Cost","Unknow","2012-07-01","2013-06-30","Discontinued",364
+"163",397,"HB-M243","LL Mountain Handlebars","CO_HB","Components","Handlebars","No",18,"Low Cost","Mountain","2012-07-01","2013-06-30","Discontinued",364
+"164",399,"HB-M763","ML Mountain Handlebars","CO_HB","Components","Handlebars","No",25,"Low Cost","Mountain","2012-07-01","2013-06-30","Discontinued",364
+"165",401,"HB-M918","HL Mountain Handlebars","CO_HB","Components","Handlebars","No",49,"Low Cost","Mountain","2012-07-01","2013-06-30","Discontinued",364
+"166",403,"HB-R504","LL Road Handlebars","CO_HB","Components","Handlebars","No",18,"Low Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"167",405,"HB-R720","ML Road Handlebars","CO_HB","Components","Handlebars","No",25,"Low Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"168",407,"HB-R956","HL Road Handlebars","CO_HB","Components","Handlebars","No",49,"Low Cost","Road","2012-07-01","2013-06-30","Discontinued",364
+"169",216,"HL-U509","Sport-100 Helmet- Black","AC_HE","Accessories","Helmets","Yes",14,"Low Cost","Unknow","2012-07-01","2013-06-30","Discontinued",364
+"170",221,"HL-U509-B","Sport-100 Helmet- Blue","AC_HE","Accessories","Helmets","Yes",14,"Low Cost","Unknow","2012-07-01","2013-06-30","Discontinued",364
+"171",213,"HL-U509-R","Sport-100 Helmet- Red","AC_HE","Accessories","Helmets","Yes",14,"Low Cost","Unknow","2012-07-01","2013-06-30","Discontinued",364
+"172",394,"HS-0296","LL Headset","CO_HS","Components","Headsets","No",15,"Low Cost","Unknow","2012-07-01",NULL,"Active",4788
+"173",395,"HS-2451","ML Headset","CO_HS","Components","Headsets","No",45,"Low Cost","Unknow","2012-07-01",NULL,"Active",4788
+"174",396,"HS-3479","HL Headset","CO_HS","Components","Headsets","No",55,"Low Cost","Unknow","2012-07-01",NULL,"Active",4788
+"175",233,"LJ-0192-L","Long-Sleeve Logo Jersey- L","CL_JE","Clothing","Jerseys","No",29,"Low Cost","Unknow","2012-07-01","2013-06-30","Discontinued",364
+"176",230,"LJ-0192-M","Long-Sleeve Logo Jersey- M","CL_JE","Clothing","Jerseys","No",29,"Low Cost","Unknow","2012-07-01","2013-06-30","Discontinued",364
+"177",227,"LJ-0192-S","Long-Sleeve Logo Jersey- S","CL_JE","Clothing","Jerseys","No",29,"Low Cost","Unknow","2012-07-01","2013-06-30","Discontinued",364
+"178",236,"LJ-0192-X","Long-Sleeve Logo Jersey- XL","CL_JE","Clothing","Jerseys","No",29,"Low Cost","Unknow","2012-07-01","2013-06-30","Discontinued",364
+"179",447,"LO-C100","Cable Lock","AC_LO","Accessories","Locks","Yes",10,"Low Cost","Unknow","2012-07-01",NULL,"Active",4788
+"180",451,"LT-H902","Headlights - Dual-Beam","AC_LI","Accessories","Lights","Yes",14,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"181",452,"LT-H903","Headlights - Weatherproof","AC_LI","Accessories","Lights","Yes",19,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"182",450,"LT-T990","Taillights - Battery-Powered","AC_LI","Accessories","Lights","Yes",6,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"183",446,"PA-T100","Touring-Panniers- Large","AC_PA","Accessories","Panniers","No",52,"Low Cost","Touring","2012-07-01",NULL,"Active",4788
+"184",448,"PU-0452","Minipump","AC_PU","Accessories","Pumps","Yes",8,"Low Cost","Unknow","2012-07-01",NULL,"Active",4788
+"185",449,"PU-M044","Mountain Pump","AC_PU","Accessories","Pumps","Yes",10,"Low Cost","Mountain","2012-07-01",NULL,"Active",4788
+"186",419,"RW-M423","LL Mountain Rear Wheel","CO_WH","Components","Wheels","Yes",39,"Low Cost","Mountain","2012-07-01",NULL,"Active",4788
+"187",420,"RW-M762","ML Mountain Rear Wheel","CO_WH","Components","Wheels","Yes",105,"Low Cost","Mountain","2012-07-01",NULL,"Active",4788
+"188",421,"RW-M928","HL Mountain Rear Wheel","CO_WH","Components","Wheels","Yes",145,"Low Cost","Mountain","2012-07-01",NULL,"Active",4788
+"189",422,"RW-R623","LL Road Rear Wheel","CO_WH","Components","Wheels","Yes",50,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"190",423,"RW-R762","ML Road Rear Wheel","CO_WH","Components","Wheels","Yes",122,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"191",424,"RW-R820","HL Road Rear Wheel","CO_WH","Components","Wheels","Yes",159,"Low Cost","Road","2012-07-01",NULL,"Active",4788
+"192",425,"RW-T905","Touring Rear Wheel","CO_WH","Components","Wheels","Yes",109,"Low Cost","Touring","2012-07-01",NULL,"Active",4788
+"193",461,"SB-M891-L","Men's Bib-Shorts- L","CL_BS","Clothing","Bib-Shorts","No",37,"Low Cost","Unknow","2012-07-01",NULL,"Active",4788
+"194",460,"SB-M891-M","Men's Bib-Shorts- M","CL_BS","Clothing","Bib-Shorts","No",37,"Low Cost","Unknow","2012-07-01",NULL,"Active",4788
+"195",459,"SB-M891-S","Men's Bib-Shorts- S","CL_BS","Clothing","Bib-Shorts","No",37,"Low Cost","Unknow","2012-07-01",NULL,"Active",4788
+"196",454,"SH-M897-L","Men's Sports Shorts- L","CL_SH","Clothing","Shorts","No",25,"Low Cost","Unknow","2012-07-01",NULL,"Active",4788
+"197",453,"SH-M897-M","Men's Sports Shorts- M","CL_SH","Clothing","Shorts","No",25,"Low Cost","Unknow","2012-07-01",NULL,"Active",4788
+"198",445,"SH-M897-S","Men's Sports Shorts- S","CL_SH","Clothing","Shorts","No",25,"Low Cost","Unknow","2012-07-01",NULL,"Active",4788
+"199",455,"SH-M897-X","Men's Sports Shorts- XL","CL_SH","Clothing","Shorts","No",25,"Low Cost","Unknow","2012-07-01",NULL,"Active",4788
+"200",458,"TG-W091-L","Women's Tights- L","CL_TI","Clothing","Tights","No",31,"Low Cost","Unknow","2012-07-01",NULL,"Active",4788
+"201",457,"TG-W091-M","Women's Tights- M","CL_TI","Clothing","Tights","No",31,"Low Cost","Unknow","2012-07-01",NULL,"Active",4788
+"202",456,"TG-W091-S","Women's Tights- S","CL_TI","Clothing","Tights","No",31,"Low Cost","Unknow","2012-07-01",NULL,"Active",4788
+"203",601,"BB-7421","LL Bottom Bracket","CO_BB","Components","Bottom Brackets","Yes",24,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"204",602,"BB-8107","ML Bottom Bracket","CO_BB","Components","Bottom Brackets","Yes",45,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"205",603,"BB-9108","HL Bottom Bracket","CO_BB","Components","Bottom Brackets","Yes",54,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"206",478,"BC-M005","Mountain Bottle Cage","AC_BC","Accessories","Bottles and Cages","No",4,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"207",479,"BC-R205","Road Bottle Cage","AC_BC","Accessories","Bottles and Cages","No",3,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"208",596,"BK-M18B-40","Mountain-500 Black- 40","BI_MB","Bikes","Mountain Bikes","Yes",295,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"209",597,"BK-M18B-42","Mountain-500 Black- 42","BI_MB","Bikes","Mountain Bikes","Yes",295,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"210",598,"BK-M18B-44","Mountain-500 Black- 44","BI_MB","Bikes","Mountain Bikes","Yes",295,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"211",599,"BK-M18B-48","Mountain-500 Black- 48","BI_MB","Bikes","Mountain Bikes","Yes",295,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"212",600,"BK-M18B-52","Mountain-500 Black- 52","BI_MB","Bikes","Mountain Bikes","Yes",295,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"213",591,"BK-M18S-40","Mountain-500 Silver- 40","BI_MB","Bikes","Mountain Bikes","Yes",308,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"214",592,"BK-M18S-42","Mountain-500 Silver- 42","BI_MB","Bikes","Mountain Bikes","Yes",308,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"215",593,"BK-M18S-44","Mountain-500 Silver- 44","BI_MB","Bikes","Mountain Bikes","Yes",308,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"216",594,"BK-M18S-48","Mountain-500 Silver- 48","BI_MB","Bikes","Mountain Bikes","Yes",308,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"217",595,"BK-M18S-52","Mountain-500 Silver- 52","BI_MB","Bikes","Mountain Bikes","Yes",308,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"218",587,"BK-M38S-38","Mountain-400-W Silver- 38","BI_MB","Bikes","Mountain Bikes","Yes",420,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"219",588,"BK-M38S-40","Mountain-400-W Silver- 40","BI_MB","Bikes","Mountain Bikes","Yes",420,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"220",589,"BK-M38S-42","Mountain-400-W Silver- 42","BI_MB","Bikes","Mountain Bikes","Yes",420,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"221",590,"BK-M38S-46","Mountain-400-W Silver- 46","BI_MB","Bikes","Mountain Bikes","Yes",420,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"222",359,"BK-M68B-38","Mountain-200 Black- 38","BI_MB","Bikes","Mountain Bikes","Yes",1252,"Medium Cost","Mountain","2013-07-01",NULL,"Active",4423
+"223",361,"BK-M68B-42","Mountain-200 Black- 42","BI_MB","Bikes","Mountain Bikes","Yes",1252,"Medium Cost","Mountain","2013-07-01",NULL,"Active",4423
+"224",363,"BK-M68B-46","Mountain-200 Black- 46","BI_MB","Bikes","Mountain Bikes","Yes",1252,"Medium Cost","Mountain","2013-07-01",NULL,"Active",4423
+"225",353,"BK-M68S-38","Mountain-200 Silver- 38","BI_MB","Bikes","Mountain Bikes","Yes",1266,"Medium Cost","Mountain","2013-07-01",NULL,"Active",4423
+"226",355,"BK-M68S-42","Mountain-200 Silver- 42","BI_MB","Bikes","Mountain Bikes","Yes",1266,"Medium Cost","Mountain","2013-07-01",NULL,"Active",4423
+"227",357,"BK-M68S-46","Mountain-200 Silver- 46","BI_MB","Bikes","Mountain Bikes","Yes",1266,"Medium Cost","Mountain","2013-07-01",NULL,"Active",4423
+"228",604,"BK-R19B-44","Road-750 Black- 44","BI_RB","Bikes","Road Bikes","Yes",344,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"229",605,"BK-R19B-48","Road-750 Black- 48","BI_RB","Bikes","Road Bikes","Yes",344,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"230",606,"BK-R19B-52","Road-750 Black- 52","BI_RB","Bikes","Road Bikes","Yes",344,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"231",584,"BK-R19B-58","Road-750 Black- 58","BI_RB","Bikes","Road Bikes","Yes",344,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"232",382,"BK-R64Y-38","Road-550-W Yellow- 38","BI_RB","Bikes","Road Bikes","Yes",713,"Medium Cost","Road","2013-07-01",NULL,"Active",4423
+"233",384,"BK-R64Y-40","Road-550-W Yellow- 40","BI_RB","Bikes","Road Bikes","Yes",713,"Medium Cost","Road","2013-07-01",NULL,"Active",4423
+"234",386,"BK-R64Y-42","Road-550-W Yellow- 42","BI_RB","Bikes","Road Bikes","Yes",713,"Medium Cost","Road","2013-07-01",NULL,"Active",4423
+"235",388,"BK-R64Y-44","Road-550-W Yellow- 44","BI_RB","Bikes","Road Bikes","Yes",713,"Medium Cost","Road","2013-07-01",NULL,"Active",4423
+"236",390,"BK-R64Y-48","Road-550-W Yellow- 48","BI_RB","Bikes","Road Bikes","Yes",713,"Medium Cost","Road","2013-07-01",NULL,"Active",4423
+"237",580,"BK-R79Y-40","Road-350-W Yellow- 40","BI_RB","Bikes","Road Bikes","Yes",1083,"Medium Cost","Road","2013-07-01",NULL,"Active",4423
+"238",581,"BK-R79Y-42","Road-350-W Yellow- 42","BI_RB","Bikes","Road Bikes","Yes",1083,"Medium Cost","Road","2013-07-01",NULL,"Active",4423
+"239",582,"BK-R79Y-44","Road-350-W Yellow- 44","BI_RB","Bikes","Road Bikes","Yes",1083,"Medium Cost","Road","2013-07-01",NULL,"Active",4423
+"240",583,"BK-R79Y-48","Road-350-W Yellow- 48","BI_RB","Bikes","Road Bikes","Yes",1083,"Medium Cost","Road","2013-07-01",NULL,"Active",4423
+"241",374,"BK-R89B-44","Road-250 Black- 44","BI_RB","Bikes","Road Bikes","Yes",1555,"High Cost","Road","2013-07-01",NULL,"Active",4423
+"242",376,"BK-R89B-48","Road-250 Black- 48","BI_RB","Bikes","Road Bikes","Yes",1555,"High Cost","Road","2013-07-01",NULL,"Active",4423
+"243",378,"BK-R89B-52","Road-250 Black- 52","BI_RB","Bikes","Road Bikes","Yes",1555,"High Cost","Road","2013-07-01",NULL,"Active",4423
+"244",380,"BK-R89B-58","Road-250 Black- 58","BI_RB","Bikes","Road Bikes","Yes",1555,"High Cost","Road","2013-07-01",NULL,"Active",4423
+"245",372,"BK-R89R-58","Road-250 Red- 58","BI_RB","Bikes","Road Bikes","Yes",1555,"High Cost","Road","2013-07-01",NULL,"Active",4423
+"246",585,"BK-T18U-44","Touring-3000 Blue- 44","BI_TB","Bikes","Touring Bikes","Yes",461,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"247",586,"BK-T18U-50","Touring-3000 Blue- 50","BI_TB","Bikes","Touring Bikes","Yes",461,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"248",565,"BK-T18U-54","Touring-3000 Blue- 54","BI_TB","Bikes","Touring Bikes","Yes",461,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"249",566,"BK-T18U-58","Touring-3000 Blue- 58","BI_TB","Bikes","Touring Bikes","Yes",461,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"250",567,"BK-T18U-62","Touring-3000 Blue- 62","BI_TB","Bikes","Touring Bikes","Yes",461,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"251",568,"BK-T18Y-44","Touring-3000 Yellow- 44","BI_TB","Bikes","Touring Bikes","Yes",461,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"252",569,"BK-T18Y-50","Touring-3000 Yellow- 50","BI_TB","Bikes","Touring Bikes","Yes",461,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"253",570,"BK-T18Y-54","Touring-3000 Yellow- 54","BI_TB","Bikes","Touring Bikes","Yes",461,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"254",571,"BK-T18Y-58","Touring-3000 Yellow- 58","BI_TB","Bikes","Touring Bikes","Yes",461,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"255",572,"BK-T18Y-62","Touring-3000 Yellow- 62","BI_TB","Bikes","Touring Bikes","Yes",461,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"256",577,"BK-T44U-46","Touring-2000 Blue- 46","BI_TB","Bikes","Touring Bikes","Yes",755,"Medium Cost","Touring","2013-07-01",NULL,"Active",4423
+"257",578,"BK-T44U-50","Touring-2000 Blue- 50","BI_TB","Bikes","Touring Bikes","Yes",755,"Medium Cost","Touring","2013-07-01",NULL,"Active",4423
+"258",579,"BK-T44U-54","Touring-2000 Blue- 54","BI_TB","Bikes","Touring Bikes","Yes",755,"Medium Cost","Touring","2013-07-01",NULL,"Active",4423
+"259",560,"BK-T44U-60","Touring-2000 Blue- 60","BI_TB","Bikes","Touring Bikes","Yes",755,"Medium Cost","Touring","2013-07-01",NULL,"Active",4423
+"260",573,"BK-T79U-46","Touring-1000 Blue- 46","BI_TB","Bikes","Touring Bikes","Yes",1482,"Medium Cost","Touring","2013-07-01",NULL,"Active",4423
+"261",574,"BK-T79U-50","Touring-1000 Blue- 50","BI_TB","Bikes","Touring Bikes","Yes",1482,"Medium Cost","Touring","2013-07-01",NULL,"Active",4423
+"262",575,"BK-T79U-54","Touring-1000 Blue- 54","BI_TB","Bikes","Touring Bikes","Yes",1482,"Medium Cost","Touring","2013-07-01",NULL,"Active",4423
+"263",576,"BK-T79U-60","Touring-1000 Blue- 60","BI_TB","Bikes","Touring Bikes","Yes",1482,"Medium Cost","Touring","2013-07-01",NULL,"Active",4423
+"264",561,"BK-T79Y-46","Touring-1000 Yellow- 46","BI_TB","Bikes","Touring Bikes","Yes",1482,"Medium Cost","Touring","2013-07-01",NULL,"Active",4423
+"265",562,"BK-T79Y-50","Touring-1000 Yellow- 50","BI_TB","Bikes","Touring Bikes","Yes",1482,"Medium Cost","Touring","2013-07-01",NULL,"Active",4423
+"266",563,"BK-T79Y-54","Touring-1000 Yellow- 54","BI_TB","Bikes","Touring Bikes","Yes",1482,"Medium Cost","Touring","2013-07-01",NULL,"Active",4423
+"267",564,"BK-T79Y-60","Touring-1000 Yellow- 60","BI_TB","Bikes","Touring Bikes","Yes",1482,"Medium Cost","Touring","2013-07-01",NULL,"Active",4423
+"268",225,"CA-1098","AWC Logo Cap","CL_CA","Clothing","Caps","No",7,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"269",559,"CH-0234","Chain","CO_CH","Components","Chains","Yes",9,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"270",484,"CL-9009","Bike Wash - Dissolver","AC_CL","Accessories","Cleaners","Yes",3,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"271",556,"CS-4759","LL Crankset","CO_CS","Components","Cranksets","Yes",78,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"272",557,"CS-6583","ML Crankset","CO_CS","Components","Cranksets","Yes",114,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"273",558,"CS-9183","HL Crankset","CO_CS","Components","Cranksets","Yes",180,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"274",555,"FB-9873","Front Brakes","CO_BR","Components","Brakes","Yes",47,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"275",552,"FD-2342","Front Derailleur","CO_DE","Components","Derailleurs","Yes",41,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"276",485,"FE-6654","Fender Set - Mountain","AC_FE","Accessories","Fenders","No",8,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"277",550,"FR-M21B-40","LL Mountain Frame - Black- 40","CO_MF","Components","Mountain Frames","Yes",137,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"278",531,"FR-M21B-42","LL Mountain Frame - Black- 42","CO_MF","Components","Mountain Frames","Yes",137,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"279",532,"FR-M21B-44","LL Mountain Frame - Black- 44","CO_MF","Components","Mountain Frames","Yes",137,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"280",533,"FR-M21B-48","LL Mountain Frame - Black- 48","CO_MF","Components","Mountain Frames","Yes",137,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"281",534,"FR-M21B-52","LL Mountain Frame - Black- 52","CO_MF","Components","Mountain Frames","Yes",137,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"282",551,"FR-M21S-40","LL Mountain Frame - Silver- 40","CO_MF","Components","Mountain Frames","Yes",145,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"283",524,"FR-M21S-42","LL Mountain Frame - Silver- 42","CO_MF","Components","Mountain Frames","Yes",145,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"284",525,"FR-M21S-44","LL Mountain Frame - Silver- 44","CO_MF","Components","Mountain Frames","Yes",145,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"285",526,"FR-M21S-48","LL Mountain Frame - Silver- 48","CO_MF","Components","Mountain Frames","Yes",145,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"286",527,"FR-M21S-52","LL Mountain Frame - Silver- 52","CO_MF","Components","Mountain Frames","Yes",145,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"287",549,"FR-M63S-38","ML Mountain Frame-W - Silver- 38","CO_MF","Components","Mountain Frames","Yes",199,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"288",511,"FR-M63S-40","ML Mountain Frame-W - Silver- 40","CO_MF","Components","Mountain Frames","Yes",199,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"289",512,"FR-M63S-42","ML Mountain Frame-W - Silver- 42","CO_MF","Components","Mountain Frames","Yes",199,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"290",513,"FR-M63S-46","ML Mountain Frame-W - Silver- 46","CO_MF","Components","Mountain Frames","Yes",199,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"291",306,"FR-M94B-38","HL Mountain Frame - Black- 38","CO_MF","Components","Mountain Frames","Yes",739,"Medium Cost","Mountain","2013-07-01",NULL,"Active",4423
+"292",298,"FR-M94B-42","HL Mountain Frame - Black- 42","CO_MF","Components","Mountain Frames","Yes",739,"Medium Cost","Mountain","2013-07-01",NULL,"Active",4423
+"293",303,"FR-M94B-46","HL Mountain Frame - Black- 46","CO_MF","Components","Mountain Frames","Yes",739,"Medium Cost","Mountain","2013-07-01",NULL,"Active",4423
+"294",309,"FR-M94S-38","HL Mountain Frame - Silver- 38","CO_MF","Components","Mountain Frames","Yes",747,"Medium Cost","Mountain","2013-07-01",NULL,"Active",4423
+"295",290,"FR-M94S-42","HL Mountain Frame - Silver- 42","CO_MF","Components","Mountain Frames","Yes",747,"Medium Cost","Mountain","2013-07-01",NULL,"Active",4423
+"296",295,"FR-M94S-46","HL Mountain Frame - Silver- 46","CO_MF","Components","Mountain Frames","Yes",747,"Medium Cost","Mountain","2013-07-01",NULL,"Active",4423
+"297",281,"FR-R38B-44","LL Road Frame - Black- 44","CO_RF","Components","Road Frames","Yes",205,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"298",284,"FR-R38B-48","LL Road Frame - Black- 48","CO_RF","Components","Road Frames","Yes",205,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"299",287,"FR-R38B-52","LL Road Frame - Black- 52","CO_RF","Components","Road Frames","Yes",205,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"300",255,"FR-R38B-58","LL Road Frame - Black- 58","CO_RF","Components","Road Frames","Yes",205,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"301",258,"FR-R38B-60","LL Road Frame - Black- 60","CO_RF","Components","Road Frames","Yes",205,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"302",261,"FR-R38B-62","LL Road Frame - Black- 62","CO_RF","Components","Road Frames","Yes",205,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"303",418,"FR-R72Y-38","ML Road Frame-W - Yellow- 38","CO_RF","Components","Road Frames","Yes",361,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"304",430,"FR-R72Y-40","ML Road Frame-W - Yellow- 40","CO_RF","Components","Road Frames","Yes",361,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"305",432,"FR-R72Y-42","ML Road Frame-W - Yellow- 42","CO_RF","Components","Road Frames","Yes",361,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"306",434,"FR-R72Y-44","ML Road Frame-W - Yellow- 44","CO_RF","Components","Road Frames","Yes",361,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"307",436,"FR-R72Y-48","ML Road Frame-W - Yellow- 48","CO_RF","Components","Road Frames","Yes",361,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"308",440,"FR-R92B-44","HL Road Frame - Black- 44","CO_RF","Components","Road Frames","Yes",869,"Medium Cost","Road","2013-07-01",NULL,"Active",4423
+"309",442,"FR-R92B-48","HL Road Frame - Black- 48","CO_RF","Components","Road Frames","Yes",869,"Medium Cost","Road","2013-07-01",NULL,"Active",4423
+"310",444,"FR-R92B-52","HL Road Frame - Black- 52","CO_RF","Components","Road Frames","Yes",869,"Medium Cost","Road","2013-07-01",NULL,"Active",4423
+"311",438,"FR-R92B-62","HL Road Frame - Black- 62","CO_RF","Components","Road Frames","Yes",869,"Medium Cost","Road","2013-07-01",NULL,"Active",4423
+"312",243,"FR-R92R-44","HL Road Frame - Red- 44","CO_RF","Components","Road Frames","Yes",869,"Medium Cost","Road","2013-07-01",NULL,"Active",4423
+"313",246,"FR-R92R-48","HL Road Frame - Red- 48","CO_RF","Components","Road Frames","Yes",869,"Medium Cost","Road","2013-07-01",NULL,"Active",4423
+"314",249,"FR-R92R-52","HL Road Frame - Red- 52","CO_RF","Components","Road Frames","Yes",869,"Medium Cost","Road","2013-07-01",NULL,"Active",4423
+"315",252,"FR-R92R-56","HL Road Frame - Red- 56","CO_RF","Components","Road Frames","Yes",869,"Medium Cost","Road","2013-07-01",NULL,"Active",4423
+"316",240,"FR-R92R-62","HL Road Frame - Red- 62","CO_RF","Components","Road Frames","Yes",869,"Medium Cost","Road","2013-07-01",NULL,"Active",4423
+"317",510,"FR-T67U-44","LL Touring Frame - Blue- 44","CO_TF","Components","Touring Frames","Yes",200,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"318",502,"FR-T67U-50","LL Touring Frame - Blue- 50","CO_TF","Components","Touring Frames","Yes",200,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"319",503,"FR-T67U-54","LL Touring Frame - Blue- 54","CO_TF","Components","Touring Frames","Yes",200,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"320",504,"FR-T67U-58","LL Touring Frame - Blue- 58","CO_TF","Components","Touring Frames","Yes",200,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"321",505,"FR-T67U-62","LL Touring Frame - Blue- 62","CO_TF","Components","Touring Frames","Yes",200,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"322",506,"FR-T67Y-44","LL Touring Frame - Yellow- 44","CO_TF","Components","Touring Frames","Yes",200,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"323",507,"FR-T67Y-50","LL Touring Frame - Yellow- 50","CO_TF","Components","Touring Frames","Yes",200,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"324",508,"FR-T67Y-54","LL Touring Frame - Yellow- 54","CO_TF","Components","Touring Frames","Yes",200,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"325",509,"FR-T67Y-58","LL Touring Frame - Yellow- 58","CO_TF","Components","Touring Frames","Yes",200,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"326",493,"FR-T67Y-62","LL Touring Frame - Yellow- 62","CO_TF","Components","Touring Frames","Yes",200,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"327",497,"FR-T98U-46","HL Touring Frame - Blue- 46","CO_TF","Components","Touring Frames","Yes",602,"Medium Cost","Touring","2013-07-01",NULL,"Active",4423
+"328",498,"FR-T98U-50","HL Touring Frame - Blue- 50","CO_TF","Components","Touring Frames","Yes",602,"Medium Cost","Touring","2013-07-01",NULL,"Active",4423
+"329",499,"FR-T98U-54","HL Touring Frame - Blue- 54","CO_TF","Components","Touring Frames","Yes",602,"Medium Cost","Touring","2013-07-01",NULL,"Active",4423
+"330",500,"FR-T98U-60","HL Touring Frame - Blue- 60","CO_TF","Components","Touring Frames","Yes",602,"Medium Cost","Touring","2013-07-01",NULL,"Active",4423
+"331",494,"FR-T98Y-46","HL Touring Frame - Yellow- 46","CO_TF","Components","Touring Frames","Yes",602,"Medium Cost","Touring","2013-07-01",NULL,"Active",4423
+"332",495,"FR-T98Y-50","HL Touring Frame - Yellow- 50","CO_TF","Components","Touring Frames","Yes",602,"Medium Cost","Touring","2013-07-01",NULL,"Active",4423
+"333",496,"FR-T98Y-54","HL Touring Frame - Yellow- 54","CO_TF","Components","Touring Frames","Yes",602,"Medium Cost","Touring","2013-07-01",NULL,"Active",4423
+"334",492,"FR-T98Y-60","HL Touring Frame - Yellow- 60","CO_TF","Components","Touring Frames","Yes",602,"Medium Cost","Touring","2013-07-01",NULL,"Active",4423
+"335",467,"GL-H102-L","Half-Finger Gloves- L","CL_GL","Clothing","Gloves","No",9,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"336",465,"GL-H102-M","Half-Finger Gloves- M","CL_GL","Clothing","Gloves","No",9,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"337",463,"GL-H102-S","Half-Finger Gloves- S","CL_GL","Clothing","Gloves","No",9,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"338",398,"HB-M243","LL Mountain Handlebars","CO_HB","Components","Handlebars","No",20,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"339",400,"HB-M763","ML Mountain Handlebars","CO_HB","Components","Handlebars","No",27,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"340",402,"HB-M918","HL Mountain Handlebars","CO_HB","Components","Handlebars","No",53,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"341",404,"HB-R504","LL Road Handlebars","CO_HB","Components","Handlebars","No",20,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"342",406,"HB-R720","ML Road Handlebars","CO_HB","Components","Handlebars","No",27,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"343",408,"HB-R956","HL Road Handlebars","CO_HB","Components","Handlebars","No",53,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"344",553,"HB-T721","LL Touring Handlebars","CO_HB","Components","Handlebars","No",20,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"345",554,"HB-T928","HL Touring Handlebars","CO_HB","Components","Handlebars","No",41,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"346",217,"HL-U509","Sport-100 Helmet- Black","AC_HE","Accessories","Helmets","Yes",13,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"347",222,"HL-U509-B","Sport-100 Helmet- Blue","AC_HE","Accessories","Helmets","Yes",13,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"348",214,"HL-U509-R","Sport-100 Helmet- Red","AC_HE","Accessories","Helmets","Yes",13,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"349",487,"HY-1023-70","Hydration Pack - 70 oz.","AC_HP","Accessories","Hydration Packs","No",21,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"350",234,"LJ-0192-L","Long-Sleeve Logo Jersey- L","CL_JE","Clothing","Jerseys","No",38,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"351",231,"LJ-0192-M","Long-Sleeve Logo Jersey- M","CL_JE","Clothing","Jerseys","No",38,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"352",228,"LJ-0192-S","Long-Sleeve Logo Jersey- S","CL_JE","Clothing","Jerseys","No",38,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"353",237,"LJ-0192-X","Long-Sleeve Logo Jersey- XL","CL_JE","Clothing","Jerseys","No",38,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"354",542,"PD-M282","LL Mountain Pedal","CO_PE",NULL,NULL,NULL,18,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"355",543,"PD-M340","ML Mountain Pedal","CO_PE",NULL,NULL,NULL,28,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"356",544,"PD-M562","HL Mountain Pedal","CO_PE",NULL,NULL,NULL,36,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"357",545,"PD-R347","LL Road Pedal","CO_PE",NULL,NULL,NULL,18,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"358",546,"PD-R563","ML Road Pedal","CO_PE",NULL,NULL,NULL,28,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"359",547,"PD-R853","HL Road Pedal","CO_PE",NULL,NULL,NULL,36,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"360",548,"PD-T852","Touring Pedal","CO_PE",NULL,NULL,NULL,36,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"361",480,"PK-7098","Patch Kit/8 Patches","AC_TT","Accessories","Tires and Tubes","Yes",1,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"362",483,"RA-H123","Hitch Rack - 4-Bike","AC_BR","Accessories","Bike Racks","Yes",45,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"363",514,"RB-9231","Rear Brakes","CO_BR","Components","Brakes","Yes",47,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"364",501,"RD-2308","Rear Derailleur","CO_DE","Components","Derailleurs","Yes",54,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"365",515,"SE-M236","LL Mountain Seat/Saddle","CO_SA","Components","Saddles","No",12,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"366",516,"SE-M798","ML Mountain Seat/Saddle","CO_SA","Components","Saddles","No",17,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"367",517,"SE-M940","HL Mountain Seat/Saddle","CO_SA","Components","Saddles","No",23,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"368",518,"SE-R581","LL Road Seat/Saddle","CO_SA","Components","Saddles","No",12,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"369",519,"SE-R908","ML Road Seat/Saddle","CO_SA","Components","Saddles","No",17,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"370",520,"SE-R995","HL Road Seat/Saddle","CO_SA","Components","Saddles","No",23,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"371",521,"SE-T312","LL Touring Seat/Saddle","CO_SA","Components","Saddles","No",12,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"372",522,"SE-T762","ML Touring Seat/Saddle","CO_SA","Components","Saddles","No",17,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"373",523,"SE-T924","HL Touring Seat/Saddle","CO_SA","Components","Saddles","No",23,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"374",476,"SH-W890-L","Women's Mountain Shorts- L","CL_SH","Clothing","Shorts","No",26,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"375",475,"SH-W890-M","Women's Mountain Shorts- M","CL_SH","Clothing","Shorts","No",26,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"376",474,"SH-W890-S","Women's Mountain Shorts- S","CL_SH","Clothing","Shorts","No",26,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"377",490,"SJ-0194-L","Short-Sleeve Classic Jersey- L","CL_JE","Clothing","Jerseys","No",42,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"378",489,"SJ-0194-M","Short-Sleeve Classic Jersey- M","CL_JE","Clothing","Jerseys","No",42,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"379",488,"SJ-0194-S","Short-Sleeve Classic Jersey- S","CL_JE","Clothing","Jerseys","No",42,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"380",491,"SJ-0194-X","Short-Sleeve Classic Jersey- XL","CL_JE","Clothing","Jerseys","No",42,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"381",482,"SO-R809-L","Racing Socks- L","CL_SO","Clothing","Socks","No",3,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"382",481,"SO-R809-M","Racing Socks- M","CL_SO","Clothing","Socks","No",3,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"383",486,"ST-1401","All-Purpose Bike Stand","AC_BS","Accessories","Bike Stands","No",59,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"384",535,"TI-M267","LL Mountain Tire","AC_TT","Accessories","Tires and Tubes","Yes",9,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"385",536,"TI-M602","ML Mountain Tire","AC_TT","Accessories","Tires and Tubes","Yes",11,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"386",537,"TI-M823","HL Mountain Tire","AC_TT","Accessories","Tires and Tubes","Yes",13,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"387",538,"TI-R092","LL Road Tire","AC_TT","Accessories","Tires and Tubes","Yes",8,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"388",539,"TI-R628","ML Road Tire","AC_TT","Accessories","Tires and Tubes","Yes",9,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"389",540,"TI-R982","HL Road Tire","AC_TT","Accessories","Tires and Tubes","Yes",12,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"390",541,"TI-T723","Touring Tire","AC_TT","Accessories","Tires and Tubes","Yes",11,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"391",528,"TT-M928","Mountain Tire Tube","AC_TT","Accessories","Tires and Tubes","Yes",2,"Low Cost","Mountain","2013-07-01",NULL,"Active",4423
+"392",529,"TT-R982","Road Tire Tube","AC_TT","Accessories","Tires and Tubes","Yes",1,"Low Cost","Road","2013-07-01",NULL,"Active",4423
+"393",530,"TT-T092","Touring Tire Tube","AC_TT","Accessories","Tires and Tubes","Yes",2,"Low Cost","Touring","2013-07-01",NULL,"Active",4423
+"394",473,"VE-C304-L","Classic Vest- L","CL_VE","Clothing","Vests","No",24,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"395",472,"VE-C304-M","Classic Vest- M","CL_VE","Clothing","Vests","No",24,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"396",471,"VE-C304-S","Classic Vest- S","CL_VE","Clothing","Vests","No",24,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
+"397",477,"WB-H098","Water Bottle - 30 oz.","AC_BC","Accessories","Bottles and Cages","No",2,"Low Cost","Unknow","2013-07-01",NULL,"Active",4423
